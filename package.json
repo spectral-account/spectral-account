@@ -1,0 +1,17 @@
+{
+  "name": "spectral-account",
+  "version": "1.0.0",
+  "private": true,
+  "description": "First-party account registration and administration portal",
+  "type": "module",
+  "scripts": { "start": "node src/server.js", "dev": "node --watch src/server.js", "test": "node --test" },
+  "engines": { "node": ">=22" },
+  "dependencies": {
+    "argon2": "0.44.0",
+    "better-sqlite3": "12.4.1",
+    "express": "5.1.0",
+    "express-rate-limit": "8.1.0",
+    "express-session": "1.18.2",
+    "helmet": "8.1.0"
+  }
+}
